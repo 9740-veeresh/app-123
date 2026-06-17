@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rent a Bhains | Buffalo on Rent</title>
+    <meta name="description" content="Rent a Bhains offers buffalo rental by the hour for milk extraction and farm fun." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <div class="brand">🐃 Rent a Bhains</div>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="#reviews">Reviews</a>
+        </div>
+      </nav>
+
+      <section class="container hero-grid">
+        <div>
+          <p class="eyebrow">Startup • Buffalo Rental • ₹250/hour</p>
+          <h1>Book a buffalo for milk, farm fun, and a fresh rural experience.</h1>
+          <p class="lead">A playful startup website for renting buffaloes by the hour with free delivery, tutorials, mission, and customer support.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#booking">Book Buffalo</a>
+            <a class="btn btn-secondary" href="#services">Explore Services</a>
+          </div>
+          <ul class="bullets">
+            <li>₹250 per hour</li>
+            <li>Free delivery in town</li>
+            <li>Beta version • development in progress</li>
+          </ul>
+        </div>
+        <div class="card highlight-card">
+          <h3>Why choose us?</h3>
+          <p>We make buffalo rental easy, joyful, and affordable for households, farms, and milk-extraction enthusiasts.</p>
+          <div class="mini-box">✅ Safe & friendly buffaloes</div>
+          <div class="mini-box">✅ Flexible hourly rental</div>
+          <div class="mini-box">✅ On-site support & tutorials</div>
+        </div>
+      </section>
+    </header>
+
+    <main class="container">
+      <section id="services" class="section-grid expanded-grid">
+        <article class="panel card-visual">
+          <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=900&q=80" alt="Buffalo in green field" />
+          <h2>Services</h2>
+          <p>Rent a buffalo for short-term milk extraction, farm demonstrations, and countryside experiences with flexible hourly slots.</p>
+          <a class="btn btn-secondary popup-btn" href="#booking">Book a buffalo</a>
+        </article>
+        <article class="panel card-visual">
+          <img src="https://images.unsplash.com/photo-1500595046743-edfa7f5f7d3d?auto=format&fit=crop&w=900&q=80" alt="Buffalo at sunrise" />
+          <h2>Free Delivery</h2>
+          <p>We bring your chosen buffalo to your location, set up the first-hour guide, and keep the process simple and friendly.</p>
+          <a class="btn btn-secondary popup-btn" href="#contact">Call the team</a>
+        </article>
+        <article class="panel card-visual">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80" alt="Milk and rural farm setup" />
+          <h2>Tutorials</h2>
+          <p>Learn handling, feeding, and dairy care with easy tutorials, videos, and a quick guide for first-time users.</p>
+          <a class="btn btn-secondary popup-btn" href="#reviews">See tutorials</a>
+        </article>
+      </section>
+
+      <section id="about" class="section-grid two-col expanded-layout">
+        <article class="panel">
+          <p class="eyebrow">About Us</p>
+          <h2>Why Rent a Bhains is a fun startup for rural experiences</h2>
+          <p>Rent a Bhains is a playful startup idea built to bring buffalo rental into the modern world. We help users enjoy rural farm experiences, milk extraction support, and simple hourly bookings without the stress of long-term ownership.</p>
+          <div class="info-stack">
+            <div class="mini-box"><strong>Mission:</strong> Make buffalo rental easy, affordable, and joyful for everyone.</div>
+            <div class="mini-box"><strong>Vision:</strong> Become the most loved rural experience platform in the region.</div>
+            <div class="mini-box"><strong>CSR:</strong> Community-first support, local farmer education, and sustainable rural practices.</div>
+          </div>
+        </article>
+        <article class="panel image-panel">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=900&q=80" alt="Buffalo and farm scenery" />
+          <div class="tag-row"><span>Free delivery</span><span>₹250/hour</span><span>Beta version</span></div>
+        </article>
+      </section>
+
+      <section class="section-grid gallery-grid">
+        <article class="panel"><img src="https://images.unsplash.com/photo-1507146426996-ef05306b995a?auto=format&fit=crop&w=900&q=80" alt="Buffalo in the field" /></article>
+        <article class="panel"><img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=900&q=80" alt="Rural dairy setup" /></article>
+        <article class="panel"><img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80" alt="Fresh milk and buffalo farm" /></article>
+      </section>
+
+      <section id="booking" class="panel booking-card expanded-layout">
+        <div>
+          <p class="eyebrow">Booking</p>
+          <h2>Book Buffalo</h2>
+          <p>Choose your booking duration and get a friendly confirmation message for your buffalo rental plan.</p>
+        </div>
+        <form id="bookingForm" class="booking-form">
+          <label>Full Name<input type="text" id="name" placeholder="Your name" required /></label>
+          <label>Hours<input type="number" id="hours" min="1" value="2" required /></label>
+          <button class="btn btn-primary popup-btn" type="submit">Confirm Booking</button>
+        </form>
+        <p id="bookingMessage" class="success-message">Book successful! Development in progress beta version.</p>
+      </section>
+
+      <section class="section-grid three-col expanded-grid">
+        <article class="panel">
+          <h2>Careers</h2>
+          <p>Join our playful startup team and help build the future of buffalo rental experiences. We welcome farm lovers, creators, and community partners.</p>
+          <a class="btn btn-secondary popup-btn" href="#contact">Apply now</a>
+        </article>
+        <article class="panel">
+          <h2>Investor Details</h2>
+          <p>Start-up funding, partnerships, and early investor interest are welcome. We are building a fun rural rental brand with a strong beta launch story.</p>
+          <a class="btn btn-secondary popup-btn" href="#contact">View investor notes</a>
+        </article>
+        <article class="panel">
+          <h2>Press Release</h2>
+          <p>Latest news, startup launch updates, and community stories from the buffalo rental world. We will share new beta features and launch milestones here.</p>
+          <a class="btn btn-secondary popup-btn" href="#contact">Read release</a>
+        </article>
+      </section>
+
+      <section id="reviews" class="section-grid three-col">
+        <article class="panel quote-card">“Fantastic and funny service. My family loved the experience.” — Riya</article>
+        <article class="panel quote-card">“Fast booking and friendly support.” — Arjun</article>
+        <article class="panel quote-card">“A unique idea, and the delivery was smooth.” — Meena</article>
+      </section>
+
+      <section class="section-grid two-col expanded-layout">
+        <article class="panel">
+          <h2>Newsletter Signup</h2>
+          <p>Sign up for updates, beta launch news, and special offers. We will keep you informed when the beta version grows.</p>
+          <form id="newsletterForm" class="booking-form">
+            <label>Email<input type="email" id="email" placeholder="you@example.com" required /></label>
+            <button class="btn btn-secondary popup-btn" type="submit">Subscribe</button>
+          </form>
+        </article>
+        <article id="contact" class="panel">
+          <h2>Contact Us</h2>
+          <p>Email: hello@rentabhains.in</p>
+          <p>Phone: +91 98765 43210</p>
+          <p>CSR & Sustainability: community-first rural startup initiatives.</p>
+          <p>Patent, copyright, and legal details are in progress.</p>
+          <div class="social-row">
+            <a class="social-chip popup-btn" href="#" aria-label="Instagram">📸 Instagram</a>
+            <a class="social-chip popup-btn" href="#" aria-label="Facebook">📘 Facebook</a>
+            <a class="social-chip popup-btn" href="#" aria-label="LinkedIn">💼 LinkedIn</a>
+            <a class="social-chip popup-btn" href="#" aria-label="YouTube">▶️ YouTube</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Rent a Bhains</h3>
+          <p>Buffalo on rent basis per hour • ₹250/hour</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <p>About • Services • Careers • Contact</p>
+        </div>
+        <div>
+          <h3>Legal</h3>
+          <p>CSR • Copyright • Patent • Investor Details</p>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Rent a Bhains. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
